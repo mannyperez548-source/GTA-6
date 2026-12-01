@@ -1,5 +1,0 @@
-services:
-  - type: web
-    name: city-driver
-    runtime: static
-    staticPublishPath: .
